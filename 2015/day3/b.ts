@@ -50,7 +50,7 @@ const updateRobotSantaLocation = (move: Move) => {
 }
 
 const input = fs
-  .readFileSync(path.join(__dirname, "input.txt"), "utf-8")
+  .readFileSync(path.join(__dirname, "input.txt.txt"), "utf-8")
   .toString()
   .trim()
 

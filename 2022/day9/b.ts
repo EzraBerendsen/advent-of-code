@@ -81,7 +81,7 @@ const tailPosition: Point = positions[positions.length - 1]
 const uniqueTailPositions: Point[] = [{ x: 0, y: 0 }]
 
 const input = fs
-  .readFileSync(path.join(__dirname, "input.txt"))
+  .readFileSync(path.join(__dirname, "input.txt.txt"))
   .toString()
   .trim()
 

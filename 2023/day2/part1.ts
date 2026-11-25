@@ -2,7 +2,7 @@ import fs from "fs";
 
 const possibleGames: number[] = []
 
-fs.readFileSync("input.txt")
+fs.readFileSync("input.txt.txt")
     .toString()
     .trim()
     .split('\n')

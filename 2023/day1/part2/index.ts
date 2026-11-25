@@ -14,7 +14,7 @@ const numbersInText: Record<string, number> = {
 
 const allNumbers: number[] = []
 
-fs.readFileSync("input.txt")
+fs.readFileSync("input.txt.txt")
     .toString()
     .trim()
     .split('\n')

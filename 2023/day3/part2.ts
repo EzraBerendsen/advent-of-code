@@ -1,6 +1,6 @@
 import fs from "fs";
 
-const lines = fs.readFileSync("input.txt")
+const lines = fs.readFileSync("input.txt.txt")
     .toString()
     .trim()
     .split('\n')

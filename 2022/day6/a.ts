@@ -2,7 +2,7 @@ import * as fs from "fs"
 import * as path from "path"
 
 const input = fs
-  .readFileSync(path.join(__dirname, "input.txt"))
+  .readFileSync(path.join(__dirname, "input.txt.txt"))
   .toString()
 
 const DISTINCT_CHARACTERS = 4

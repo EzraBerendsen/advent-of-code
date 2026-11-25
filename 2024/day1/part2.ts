@@ -1,6 +1,6 @@
 import fs from "fs";
 
-const lines = fs.readFileSync("input.txt")
+const lines = fs.readFileSync("input.txt.txt")
   .toString()
   .trim()
   .split('\n')
@@ -14,12 +14,14 @@ lines.forEach((line) => {
   rights.push(parseInt(right, 10))
 })
 
-lefts.sort((a, z) => a - z)
-rights.sort((a, z) => a - z)
-
 let totalDistance = 0
-while (lefts.length > 0 && rights.length > 0) {
-  totalDistance += Math.abs(lefts.shift()! - rights.shift()!)
-}
+lefts.forEach((left) => {
+  let calc = 0
+  rights.forEach((right) => {
+    if (left == right) calc++
+  })
+
+  totalDistance += (left * calc)
+})
 
 console.log(totalDistance)

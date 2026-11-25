@@ -2,7 +2,7 @@ import * as fs from "fs"
 import * as path from "path"
 
 const lines = fs
-  .readFileSync(path.join(__dirname, "input.txt"))
+  .readFileSync(path.join(__dirname, "input.txt.txt"))
   .toString()
   .split("\n")
 

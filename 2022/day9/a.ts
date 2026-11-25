@@ -43,7 +43,7 @@ const headPosition: Point = { x: 0, y: 0 }
 const tailPosition: Point = { x: 0, y: 0 }
 
 const input = fs
-  .readFileSync(path.join(__dirname, "input.txt"))
+  .readFileSync(path.join(__dirname, "input.txt.txt"))
   .toString()
   .trim()
 

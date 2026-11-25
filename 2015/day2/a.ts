@@ -2,7 +2,7 @@ import fs from "fs"
 import path from "path"
 
 const input = fs
-  .readFileSync(path.join(__dirname, "input.txt"), "utf-8")
+  .readFileSync(path.join(__dirname, "input.txt.txt"), "utf-8")
   .toString()
   .trim()
 const lines = input.split("\n")
